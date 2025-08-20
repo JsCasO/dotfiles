@@ -1,0 +1,11 @@
+term=kitty
+location=center
+widht=500
+show_all=true
+allow_images=true
+allow_markup=true
+line_wrap=word
+no_actions=true
+hide_scroll=true
+gtk_dark=false
+insensitive=false
